@@ -26,7 +26,7 @@ Here are a couple of examples:
 
 ```c++
 // A simple logger to stderr
-constexpr auto log_cerr = [](const std::string& message) {
+constexpr auto log_cerr = [](sqlpp::log_category, const std::string& message) {
   std::cerr << message << '\n';
 };
 
